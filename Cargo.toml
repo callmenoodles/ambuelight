@@ -1,0 +1,18 @@
+[package]
+name = "ambuelight"
+version = "0.1.0"
+description = "Ambient hue light solution for Zigbee lamps"
+authors = ["callmenoodles"]
+keywords = ["zigbee", "hue", "mqtt", "zigbee2mqtt", "ambilight"]
+edition = "2024"
+license = "MIT"
+license-file = "LICENSE"
+publish = false
+repository = "https://github.com/callmenoodles/ambuelight"
+
+[dependencies]
+scap = "0.1.0-beta.1"
+paho-mqtt = "0.13.3"
+log = "0.4.29"
+ctrlc = "3.5.1"
+dotenv = "0.15.0"
